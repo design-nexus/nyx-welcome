@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 authors = ["Ken Smith"]
-repository = "https://github.com/nyxos-project/nyx-welcome"
+repository = "https://github.com/design-nexus/nyx-welcome"
 
 [profile.release]
 lto = "thin"

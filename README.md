@@ -32,7 +32,7 @@ groups an item needs are listed there, and each has to be agreed to. A failed st
 be tried again; what already worked isn't repeated.
 
 The software is the catalog Nyx Store uses (`nyx-catalog`, in
-[nyx-system](https://github.com/nyxos-project/nyx-system)).
+[nyx-system](https://github.com/design-nexus/nyx-system)).
 
 ```sh
 nyx-welcome                 # open it
